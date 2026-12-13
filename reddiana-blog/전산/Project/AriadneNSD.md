@@ -37,7 +37,8 @@ date: 2026-12-13
 *영상이 안 보이면: [YouTube Shorts에서 보기](https://youtube.com/shorts/1ayU9sVtmKw)*
 
 무엇보다 플로우차트보다 지면을 작게 차지하기 때문에 복잡하고 커다란 로직을 표현하는데 훨씬 적합하다.
-[Same Logic, Half the Page. The overlooked case for… | by Seil Suh | Dec, 2026 | Medium](https://medium.com/@reddiana/same-logic-half-the-page-d1394c9e1ee0)
+→ [[NS 차트는 플로우차트의 절반이면 된다]]
+
 # 무엇이 다른가
 
 ## Claude가 NS 차트를 그려 준다

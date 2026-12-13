@@ -3924,3 +3924,13 @@ settings:
     border-radius: 6px;
 */    
 }
+
+/* Custom: AriadneNSD logos are made for any background, so keep them transparent */
+.theme-dark .internal-embed[src*="logo-aegean"],
+.theme-dark .internal-embed[src*="wordmark"],
+.theme-dark .internal-embed[src*="logo-aegean"] img,
+.theme-dark .internal-embed[src*="wordmark"] img,
+.theme-dark img[src*="logo-aegean"],
+.theme-dark img[src*="wordmark"] {
+    background-color: transparent !important;
+}

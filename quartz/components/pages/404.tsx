@@ -16,8 +16,13 @@ const NotFound: QuartzComponent = ({ cfg, ctx }: QuartzComponentProps) => {
         width: "100%",
       }}
     >
-      <article class="popover-hint">
-        <h1>404</h1>
+      <article
+        class="popover-hint"
+        style={{
+          padding: "1.75rem 2rem",
+        }}
+      >
+        <h1 style={{ marginTop: 0 }}>404</h1>
         <p>{i18n(cfg.locale).pages.error.notFound}</p>
         <a href={baseDir}>{i18n(cfg.locale).pages.error.home}</a>
         <script

@@ -261,7 +261,7 @@ plugins:
         - tags
         - aliases
       excludedProperties: []
-      hidePropertiesView: false
+      hidePropertiesView: true
       delimiters: ---
       language: yaml
     order: 5
@@ -299,6 +299,7 @@ layout:
         beforeBody: []
         left: []
         right: []
+        footer: []
     content: {}
     folder:
       exclude:

@@ -7,5 +7,6 @@
     "color-extend"
   ],
   "baseFontSizeAction": true,
-  "interfaceFontFamily": "D2Coding"
+  "interfaceFontFamily": "D2Coding",
+  "showRibbon": true
 }

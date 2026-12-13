@@ -204,4 +204,4 @@ claude.ai에서는 플러그인 화면에서 추가 › 마켓플레이스 추�
 
 # 써 보고 알려 주세요
 
-코드는 Apache 2.0, 글은 CC BY 4.0이라 누구나 가져다 쓰고 고치고 팔 수 있다. 가져다 썼다고 알려만 주면 된다. 써 보고 불편한 점이나 버그는 [GitHub Issues](https://github.com/reddiana/AriadneNSD/issues)에 남겨 주면 고맙겠다.
+코드는 Apache 2.0, 글은 CC BY 4.0이라 누구나 가져다 쓰고 고치고 팔 수도 있다. 내게 알려만 주면 된다. 써 보고 불편한 점이나 버그는 [GitHub Issues](https://github.com/reddiana/AriadneNSD/issues)에 남겨 주시면 감사하겠습니다.
